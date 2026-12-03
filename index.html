@@ -1,1309 +1,411 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-
   <meta charset="UTF-8">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>2026 Fall - Reporting and Writing 1 - Jenny Wang</title>
-
-
-  <!-- =========================================
-       FONTS
-  ========================================== -->
+  <title>Jenny Wang | Reporting & Writing 1</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
-
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
-
-
-  <!-- =========================================
-       CSS
-  ========================================== -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
-
-    /* =========================================
-       BASIC RESET
-    ========================================= */
-
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
     }
 
-
     html {
       scroll-behavior: smooth;
     }
 
-
     body {
-
-      background-color: #f5f3ee;
-
-      color: #171717;
-
+      background: #ffffff;
+      color: #222222;
       font-family: "Inter", sans-serif;
-
       line-height: 1.6;
-
-      min-height: 100vh;
-
-      position: relative;
-
     }
-
-
-
-    /* =========================================
-       BACKGROUND IMAGE
-
-       Your newspaper image appears at 10%
-       opacity.
-    ========================================== */
-
-    body::before {
-
-      content: "";
-
-      position: fixed;
-
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-
-      background-image: url("background-image.jpg");
-
-      background-size: cover;
-
-      background-position: center;
-
-      background-repeat: no-repeat;
-
-      opacity: 0.10;
-
-      z-index: -2;
-
-      pointer-events: none;
-
-    }
-
-
-
-    /* =========================================
-       MAIN PAGE
-    ========================================== */
 
     .page {
-
-      width: 94%;
-
-      max-width: 1400px;
-
-      margin: 25px auto;
-
-      padding: 35px 50px;
-
-      background-color: rgba(245, 243, 238, 0.93);
-
-      min-height: calc(100vh - 50px);
-
+      width: 90%;
+      max-width: 1150px;
+      margin: 0 auto;
+      padding: 30px 0;
+      min-height: 100vh;
     }
 
-
-
-    /* =========================================
-       TOP INFORMATION
-    ========================================== */
+    /* HEADER */
 
     .top-info {
-
       display: flex;
-
       justify-content: space-between;
-
-      align-items: center;
-
       font-size: 10px;
-
       font-weight: 600;
-
       letter-spacing: 1.5px;
-
-      color: #555;
-
-      padding-bottom: 12px;
-
+      color: #777777;
+      padding-bottom: 15px;
+      border-bottom: 1px solid #eeeeee;
     }
-
-
-
-    /* =========================================
-       NEWSPAPER TITLE
-    ========================================== */
 
     .masthead {
-
-      text-align: center;
-
-      padding: 20px 0;
-
+      padding: 35px 0 25px;
     }
-
 
     .masthead h1 {
-
-      font-family: "Libre Baskerville", serif;
-
-      font-size: clamp(45px, 7vw, 82px);
-
+      font-size: clamp(40px, 6vw, 65px);
       font-weight: 700;
-
-      letter-spacing: -3px;
-
-      line-height: 1.1;
-
+      letter-spacing: -2px;
+      color: #171717;
     }
-
 
     .masthead p {
-
       margin-top: 10px;
-
-      font-size: 11px;
-
-      letter-spacing: 3px;
-
-      text-transform: uppercase;
-
-      color: #666;
-
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      color: #666666;
     }
 
-
-
-    /* =========================================
-       DECORATIVE NEWSPAPER LINES
-    ========================================== */
-
-    .decorative-line {
-
-      width: 100%;
-
-      height: 1px;
-
-      background: #222;
-
-      position: relative;
-
-      margin: 8px 0;
-
-    }
-
-
-    .decorative-line::after {
-
-      content: "";
-
-      position: absolute;
-
-      left: 0;
-
-      right: 0;
-
-      top: 4px;
-
-      height: 1px;
-
-      background: #999;
-
-    }
-
-
-
-    /* =========================================
-       NAVIGATION
-    ========================================== */
+    /* NAVIGATION */
 
     .navigation {
-
       display: flex;
-
-      justify-content: center;
-
-      align-items: center;
-
       flex-wrap: wrap;
-
-      gap: 35px;
-
-      padding: 15px 0;
-
+      gap: 30px;
+      padding: 18px 0;
+      border-top: 1px solid #eeeeee;
+      border-bottom: 1px solid #eeeeee;
     }
-
 
     .navigation a {
-
-      color: #171717;
-
+      color: #333333;
       text-decoration: none;
-
       font-size: 11px;
-
-      font-weight: 700;
-
-      letter-spacing: 1.5px;
-
+      font-weight: 600;
+      letter-spacing: 1px;
+      transition: color 0.2s;
     }
-
 
     .navigation a:hover {
-
-      color: #4A70A9;
-
+      color: #5F259F;
     }
 
-
-
-    /* =========================================
-       SECTION HEADINGS
-    ========================================== */
+    /* SECTION HEADINGS */
 
     .section-label {
-
       display: flex;
-
       align-items: center;
-
       gap: 15px;
-
       margin-bottom: 22px;
-
     }
-
 
     .section-label span {
-
       font-size: 11px;
-
       font-weight: 700;
-
       letter-spacing: 2px;
-
-      color: #4A70A9;
-
+      color: #5F259F;
     }
-
 
     .small-line {
-
       flex: 1;
-
       height: 1px;
-
-      background: #999;
-
+      background: #eeeeee;
     }
 
-
-
-    /* =========================================
-       FEATURED SECTION
-    ========================================== */
+    /* FEATURED */
 
     .featured-section {
-
-      margin-top: 55px;
-
-      margin-bottom: 80px;
-
+      margin: 55px 0 70px;
     }
-
 
     .featured-grid {
-
-      display: grid;
-
-      grid-template-columns: 2fr 1fr;
-
-      gap: 45px;
-
-      border-top: 1px solid #999;
-
-      padding-top: 25px;
-
+      border-top: 1px solid #eeeeee;
+      padding-top: 28px;
     }
-
-
-
-    /* =========================================
-       FEATURED ARTICLE
-    ========================================== */
-
-    .featured-story {
-
-      padding-right: 40px;
-
-      border-right: 1px solid #aaa;
-
-    }
-
 
     .featured-label {
-
       font-size: 10px;
-
       font-weight: 700;
-
       letter-spacing: 2px;
-
-      color: #4A70A9;
-
+      color: #5F259F;
       margin-bottom: 15px;
-
     }
-
 
     .featured-story h2 {
-
-      font-family: "Libre Baskerville", serif;
-
-      font-size: clamp(32px, 4vw, 55px);
-
+      font-size: clamp(32px, 4vw, 52px);
+      font-weight: 600;
+      letter-spacing: -1.5px;
       line-height: 1.2;
-
       margin-bottom: 20px;
-
     }
-
 
     .story-description {
-
       max-width: 750px;
-
       font-size: 15px;
-
-      color: #444;
-
-      margin-bottom: 25px;
-
+      color: #555555;
+      line-height: 1.8;
+      margin-bottom: 22px;
     }
-
 
     .story-info {
-
       display: flex;
-
       gap: 10px;
-
-      font-size: 9px;
-
+      font-size: 10px;
       font-weight: 600;
-
       letter-spacing: 1px;
-
-      color: #777;
-
+      color: #888888;
       margin-bottom: 20px;
-
     }
-
 
     .read-more {
-
-      color: #4A70A9;
-
+      color: #5F259F;
       text-decoration: none;
-
-      font-size: 10px;
-
+      font-size: 11px;
       font-weight: 700;
-
       letter-spacing: 1px;
-
     }
-
 
     .read-more:hover {
-
       text-decoration: underline;
-
     }
 
-
-
-    /* =========================================
-       LATEST WORK
-    ========================================== */
-
-    .latest-heading h3 {
-
-      font-family: "Libre Baskerville", serif;
-
-      font-size: 21px;
-
-      margin-bottom: 5px;
-
-    }
-
-
-    .story-item {
-
-      display: grid;
-
-      grid-template-columns: 35px 1fr;
-
-      gap: 12px;
-
-      padding: 17px 0;
-
-      border-bottom: 1px solid #bbb;
-
-    }
-
-
-    .story-number {
-
-      font-family: "Libre Baskerville", serif;
-
-      font-size: 17px;
-
-      color: #888;
-
-    }
-
-
-    .story-category {
-
-      display: block;
-
-      font-size: 9px;
-
-      font-weight: 700;
-
-      letter-spacing: 1.5px;
-
-      color: #4A70A9;
-
-      margin-bottom: 5px;
-
-    }
-
-
-    .story-item h4 {
-
-      font-family: "Libre Baskerville", serif;
-
-      font-size: 15px;
-
-      margin-bottom: 6px;
-
-    }
-
-
-    .story-item a {
-
-      color: #4A70A9;
-
-      text-decoration: none;
-
-      font-size: 9px;
-
-      font-weight: 700;
-
-      letter-spacing: 1px;
-
-    }
-
-
-    .story-item a:hover {
-
-      text-decoration: underline;
-
-    }
-
-
-
-    /* =========================================
-       WORK ARCHIVE
-    ========================================== */
+    /* WORK ARCHIVE */
 
     .archive-section {
-
-      margin-bottom: 80px;
-
+      margin-bottom: 70px;
     }
-
 
     .archive-grid {
-
       display: grid;
-
       grid-template-columns: repeat(3, 1fr);
-
-      gap: 25px;
-
+      gap: 30px;
     }
-
 
     .archive-card {
-
-      border-top: 3px solid #222;
-
+      border-top: 2px solid #5F259F;
       padding: 18px 5px 22px;
-
     }
-
 
     .archive-number {
-
-      font-family: "Libre Baskerville", serif;
-
-      font-size: 27px;
-
-      color: #888;
-
+      font-size: 26px;
+      font-weight: 600;
+      color: #999999;
       margin-bottom: 5px;
-
     }
 
+    .story-category {
+      display: block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      color: #5F259F;
+      margin-bottom: 8px;
+    }
 
     .archive-card h3 {
-
-      font-family: "Libre Baskerville", serif;
-
-      font-size: 21px;
-
-      line-height: 1.3;
-
+      font-size: 20px;
+      font-weight: 600;
       margin: 5px 0 10px;
-
     }
-
 
     .archive-card p {
-
-      font-size: 12px;
-
-      color: #555;
-
+      font-size: 13px;
+      color: #666666;
       margin-bottom: 15px;
-
+      line-height: 1.7;
     }
-
 
     .archive-card a {
-
-      color: #4A70A9;
-
+      color: #5F259F;
       text-decoration: none;
-
-      font-size: 9px;
-
+      font-size: 10px;
       font-weight: 700;
-
       letter-spacing: 1px;
-
     }
-
 
     .archive-card a:hover {
-
       text-decoration: underline;
-
     }
-
 
     .sub-links {
-
       display: flex;
-
       gap: 18px;
-
       flex-wrap: wrap;
-
     }
 
-
-
-    /* =========================================
-       INTERACTIVE STORY
-    ========================================== */
-
-    .interactive-section {
-
-      border-top: 1px solid #999;
-
-      padding-top: 30px;
-
-      margin-bottom: 80px;
-
-    }
-
-
-    .interactive-content {
-
-      display: grid;
-
-      grid-template-columns: 1.2fr 1fr;
-
-      gap: 60px;
-
-      align-items: center;
-
-    }
-
-
-    .interactive-content h2 {
-
-      font-family: "Libre Baskerville", serif;
-
-      font-size: clamp(30px, 4vw, 50px);
-
-      line-height: 1.2;
-
-    }
-
-
-    .interactive-content p {
-
-      font-size: 14px;
-
-      color: #444;
-
-      margin-bottom: 18px;
-
-    }
-
-
-    .interactive-button {
-
-      display: inline-block;
-
-      border: 1px solid #4A70A9;
-
-      padding: 10px 15px;
-
-      color: #4A70A9;
-
-      text-decoration: none;
-
-      font-size: 9px;
-
-      font-weight: 700;
-
-      letter-spacing: 1px;
-
-    }
-
-
-    .interactive-button:hover {
-
-      background-color: #4A70A9;
-
-      color: white;
-
-    }
-
-
-
-    /* =========================================
-       REFLECTIONS
-    ========================================== */
-
-    .reflection-section {
-
-      border-top: 1px solid #999;
-
-      padding-top: 30px;
-
-      margin-bottom: 80px;
-
-    }
-
-
-    .reflection-content {
-
-      display: grid;
-
-      grid-template-columns: 1.3fr 1fr;
-
-      gap: 60px;
-
-      align-items: center;
-
-    }
-
-
-    .reflection-content h2 {
-
-      font-family: "Libre Baskerville", serif;
-
-      font-size: clamp(30px, 4vw, 48px);
-
-      line-height: 1.2;
-
-    }
-
-
-    .reflection-content p {
-
-      font-size: 15px;
-
-      color: #444;
-
-    }
-
-
-
-    /* =========================================
-       ABOUT
-    ========================================== */
+    /* ABOUT */
 
     .about-section {
-
-      border-top: 1px solid #999;
-
+      border-top: 1px solid #eeeeee;
       padding-top: 30px;
-
-      margin-bottom: 70px;
-
+      margin-bottom: 65px;
     }
-
 
     .about-grid {
-
-      display: grid;
-
-      grid-template-columns: 1fr 1fr;
-
-      gap: 60px;
-
-      align-items: center;
-
+      max-width: 750px;
     }
-
-
-    .about-grid h2 {
-
-      font-family: "Libre Baskerville", serif;
-
-      font-size: clamp(35px, 5vw, 60px);
-
-      line-height: 1.1;
-
-    }
-
 
     .about-grid p {
-
       font-size: 15px;
-
-      color: #444;
-
+      color: #555555;
+      line-height: 1.8;
     }
 
-
-
-    /* =========================================
-       FOOTER
-    ========================================== */
+    /* FOOTER */
 
     footer {
-
-      margin-top: 30px;
-
+      border-top: 1px solid #eeeeee;
+      padding-top: 18px;
     }
-
 
     .footer-content {
-
       display: flex;
-
       justify-content: space-between;
-
-      padding: 18px 0;
-
-      font-size: 9px;
-
+      gap: 12px;
+      font-size: 10px;
       font-weight: 600;
-
-      letter-spacing: 1.2px;
-
-      color: #777;
-
+      letter-spacing: 1px;
+      color: #888888;
     }
 
-
-
-    /* =========================================
-       TABLET
-    ========================================== */
+    /* RESPONSIVE DESIGN */
 
     @media (max-width: 900px) {
-
-      .page {
-
-        width: 100%;
-
-        margin: 0;
-
-        padding: 25px;
-
-      }
-
-
-      .featured-grid {
-
-        grid-template-columns: 1fr;
-
-      }
-
-
-      .featured-story {
-
-        border-right: none;
-
-        border-bottom: 1px solid #aaa;
-
-        padding-right: 0;
-
-        padding-bottom: 35px;
-
-      }
-
-
       .archive-grid {
-
         grid-template-columns: repeat(2, 1fr);
-
       }
-
-
-      .interactive-content {
-
-        grid-template-columns: 1fr;
-
-        gap: 25px;
-
-      }
-
-
-      .reflection-content {
-
-        grid-template-columns: 1fr;
-
-      }
-
-
-      .about-grid {
-
-        grid-template-columns: 1fr;
-
-      }
-
     }
-
-
-
-    /* =========================================
-       PHONE
-    ========================================== */
 
     @media (max-width: 600px) {
-
       .page {
-
-        padding: 20px;
-
+        width: 90%;
+        padding: 20px 0;
       }
-
-
-      .top-info {
-
-        font-size: 7px;
-
-        gap: 10px;
-
-      }
-
 
       .masthead h1 {
-
         font-size: 42px;
-
       }
-
 
       .masthead p {
-
-        font-size: 8px;
-
-        letter-spacing: 2px;
-
+        font-size: 9px;
+        letter-spacing: 1px;
       }
-
 
       .navigation {
-
-        gap: 15px;
-
+        gap: 15px 20px;
       }
-
 
       .navigation a {
-
-        font-size: 8px;
-
+        font-size: 9px;
       }
-
 
       .archive-grid {
-
         grid-template-columns: 1fr;
-
       }
-
 
       .footer-content {
-
         flex-direction: column;
-
-        gap: 8px;
-
-        text-align: center;
-
+        font-size: 9px;
       }
-
     }
-
   </style>
-
 </head>
-
 
 <body>
 
-
-  <!-- =========================================
-       PAGE
-  ========================================== -->
-
   <div class="page">
 
-
-    <!-- =========================================
-         HEADER
-    ========================================== -->
+    <!-- HEADER -->
 
     <header class="site-header">
 
-
       <div class="top-info">
-
-        <span>VOL. 01</span>
-
         <span>FALL 2026</span>
-
         <span>REPORTING & WRITING 1</span>
-
       </div>
-
 
       <div class="masthead">
-
-        <h1>THE JOURNAL</h1>
-
-        <p>
-          Journalism • Media • Culture • Storytelling
-        </p>
-
+        <h1>Jenny Wang</h1>
+        <p>Journalism • Media • Culture • Storytelling</p>
       </div>
 
-
-      <div class="decorative-line"></div>
-
-
       <nav class="navigation">
-
         <a href="index.html">HOME</a>
-
         <a href="#stories">STORIES</a>
-
         <a href="#work">WORK ARCHIVE</a>
-
-        <a href="#reflections">REFLECTIONS</a>
-
         <a href="#about">ABOUT</a>
-
       </nav>
-
-
-      <div class="decorative-line"></div>
-
 
     </header>
 
-
-
-    <!-- =========================================
-         FEATURED
-    ========================================== -->
-
     <main>
 
+      <!-- FEATURED -->
 
       <section id="stories" class="featured-section">
 
-
         <div class="section-label">
-
           <span>FEATURED</span>
-
           <div class="small-line"></div>
-
         </div>
-
 
         <div class="featured-grid">
 
-
-          <!-- MAIN FEATURE -->
-
           <article class="featured-story">
 
-
             <div class="featured-label">
-
               JOURNALISM • FEATURE
-
             </div>
-
 
             <h2>
               Reporting, Writing & Storytelling
             </h2>
 
-
             <p class="story-description">
-
               A collection of my work for Reporting and
               Writing 1, exploring journalism, visual
               storytelling, media, and the ways stories
               help us understand the world.
-
             </p>
 
-
             <div class="story-info">
-
               <span>BY JENNY WANG</span>
-
               <span>•</span>
-
               <span>FALL 2026</span>
-
             </div>
-
 
             <a class="read-more" href="#work">
-
               EXPLORE MY WORK →
-
             </a>
 
-
           </article>
-
-
-
-          <!-- LATEST WORK -->
-
-          <aside class="latest-stories">
-
-
-            <div class="latest-heading">
-
-              <h3>LATEST WORK</h3>
-
-            </div>
-
-
-            <!-- Homework 6 -->
-
-            <article class="story-item">
-
-              <span class="story-number">06</span>
-
-              <div>
-
-                <span class="story-category">
-                  HOMEWORK
-                </span>
-
-                <h4>
-                  Homework #6
-                </h4>
-
-                <a href="homework6-image1.html">
-                  READ →
-                </a>
-
-              </div>
-
-            </article>
-
-
-            <!-- Homework 7 -->
-
-            <article class="story-item">
-
-              <span class="story-number">07</span>
-
-              <div>
-
-                <span class="story-category">
-                  HOMEWORK
-                </span>
-
-                <h4>
-                  Homework #7
-                </h4>
-
-                <a href="homework7-image1.html">
-                  READ →
-                </a>
-
-              </div>
-
-            </article>
-
-
-            <!-- Homework 8 -->
-
-            <article class="story-item">
-
-              <span class="story-number">08</span>
-
-              <div>
-
-                <span class="story-category">
-                  HOMEWORK
-                </span>
-
-                <h4>
-                  Homework #8
-                </h4>
-
-                <a href="homework8-image1.html">
-                  READ →
-                </a>
-
-              </div>
-
-            </article>
-
-
-            <!-- Homework 9 -->
-
-            <article class="story-item">
-
-              <span class="story-number">09</span>
-
-              <div>
-
-                <span class="story-category">
-                  HOMEWORK
-                </span>
-
-                <h4>
-                  Homework #9
-                </h4>
-
-                <a href="homework9-image1.html">
-                  READ →
-                </a>
-
-              </div>
-
-            </article>
-
-
-            <!-- Homework 10 -->
-
-            <article class="story-item">
-
-              <span class="story-number">10</span>
-
-              <div>
-
-                <span class="story-category">
-                  INTERACTIVE
-                </span>
-
-                <h4>
-                  Homework #10
-                </h4>
-
-                <a href="homework10-part1.html">
-                  READ →
-                </a>
-
-              </div>
-
-            </article>
-
-
-          </aside>
-
 
         </div>
 
       </section>
 
-
-
-      <!-- =========================================
-           WORK ARCHIVE
-      ========================================== -->
+      <!-- WORK ARCHIVE -->
 
       <section id="work" class="archive-section">
 
-
         <div class="section-label">
-
           <span>WORK ARCHIVE</span>
-
           <div class="small-line"></div>
-
         </div>
-
 
         <div class="archive-grid">
 
-
-          <!-- Homework 1 -->
+          <!-- HOMEWORK 1 -->
 
           <article class="archive-card">
 
-            <div class="archive-number">
-              01
-            </div>
+            <div class="archive-number">01</div>
 
-            <span class="story-category">
-              REPORTING
-            </span>
+            <span class="story-category">REPORTING</span>
 
-            <h3>
-              Homework #1
-            </h3>
+            <h3>Homework #1</h3>
 
             <p>
               Written work and reporting from the course.
@@ -1315,30 +417,21 @@
 
           </article>
 
-
-
-          <!-- Homework 2 -->
+          <!-- HOMEWORK 2 -->
 
           <article class="archive-card">
 
-            <div class="archive-number">
-              02
-            </div>
+            <div class="archive-number">02</div>
 
-            <span class="story-category">
-              VISUAL ANALYSIS
-            </span>
+            <span class="story-category">VISUAL ANALYSIS</span>
 
-            <h3>
-              Homework #2
-            </h3>
+            <h3>Homework #2</h3>
 
             <p>
               Visual storytelling and image-based work.
             </p>
 
             <div class="sub-links">
-
               <a href="homework2-image1.html">
                 IMAGE 1 →
               </a>
@@ -1346,28 +439,19 @@
               <a href="homework2-image2.html">
                 IMAGE 2 →
               </a>
-
             </div>
 
           </article>
 
-
-
-          <!-- Homework 3 -->
+          <!-- HOMEWORK 3 -->
 
           <article class="archive-card">
 
-            <div class="archive-number">
-              03
-            </div>
+            <div class="archive-number">03</div>
 
-            <span class="story-category">
-              REPORTING
-            </span>
+            <span class="story-category">REPORTING</span>
 
-            <h3>
-              Homework #3
-            </h3>
+            <h3>Homework #3</h3>
 
             <p>
               Reporting and writing work presented
@@ -1375,7 +459,6 @@
             </p>
 
             <div class="sub-links">
-
               <a href="homework3-part1.html">
                 PART 1 →
               </a>
@@ -1383,28 +466,19 @@
               <a href="homework3-part2.html">
                 PART 2 →
               </a>
-
             </div>
 
           </article>
 
-
-
-          <!-- Homework 4 -->
+          <!-- HOMEWORK 4 -->
 
           <article class="archive-card">
 
-            <div class="archive-number">
-              04
-            </div>
+            <div class="archive-number">04</div>
 
-            <span class="story-category">
-              PHOTOJOURNALISM
-            </span>
+            <span class="story-category">PHOTOJOURNALISM</span>
 
-            <h3>
-              Homework #4
-            </h3>
+            <h3>Homework #4</h3>
 
             <p>
               Image-based work exploring visual
@@ -1412,7 +486,6 @@
             </p>
 
             <div class="sub-links">
-
               <a href="homework4-image1.html">
                 IMAGE 1 →
               </a>
@@ -1420,28 +493,19 @@
               <a href="homework4-image2.html">
                 IMAGE 2 →
               </a>
-
             </div>
 
           </article>
 
-
-
-          <!-- Homework 5 -->
+          <!-- HOMEWORK 5 -->
 
           <article class="archive-card">
 
-            <div class="archive-number">
-              05
-            </div>
+            <div class="archive-number">05</div>
 
-            <span class="story-category">
-              VISUAL STORY
-            </span>
+            <span class="story-category">VISUAL STORY</span>
 
-            <h3>
-              Homework #5
-            </h3>
+            <h3>Homework #5</h3>
 
             <p>
               Visual and written journalism work.
@@ -1453,225 +517,51 @@
 
           </article>
 
-
-
-          <!-- Reflections -->
-
-          <article class="archive-card">
-
-            <div class="archive-number">
-              ✦
-            </div>
-
-            <span class="story-category">
-              PERSONAL
-            </span>
-
-            <h3>
-              Reflections
-            </h3>
-
-            <p>
-              Personal reflections on journalism,
-              writing, and storytelling.
-            </p>
-
-            <a href="reflections.html">
-              READ REFLECTIONS →
-            </a>
-
-          </article>
-
-
         </div>
 
       </section>
 
-
-
-      <!-- =========================================
-           INTERACTIVE STORY
-      ========================================== -->
-
-      <section class="interactive-section">
-
-
-        <div class="section-label">
-
-          <span>INTERACTIVE STORY</span>
-
-          <div class="small-line"></div>
-
-        </div>
-
-
-        <div class="interactive-content">
-
-
-          <div>
-
-            <span class="story-category">
-              HOMEWORK #10
-            </span>
-
-            <h2>
-              Interactive Story
-            </h2>
-
-          </div>
-
-
-          <div>
-
-            <p>
-
-              Explore my interactive storytelling project
-              created as part of Reporting and Writing 1.
-
-            </p>
-
-
-            <a
-              class="interactive-button"
-              href="https://jennyw27.github.io/Interactive-Story/"
-              target="_blank"
-            >
-
-              VISIT INTERACTIVE STORY →
-
-            </a>
-
-          </div>
-
-
-        </div>
-
-      </section>
-
-
-
-      <!-- =========================================
-           REFLECTIONS
-      ========================================== -->
-
-      <section id="reflections" class="reflection-section">
-
-
-        <div class="section-label">
-
-          <span>REFLECTIONS</span>
-
-          <div class="small-line"></div>
-
-        </div>
-
-
-        <div class="reflection-content">
-
-
-          <div>
-
-            <span class="story-category">
-              JOURNALISM • PERSONAL REFLECTION
-            </span>
-
-            <h2>
-              Reflections on Journalism
-            </h2>
-
-          </div>
-
-
-          <p>
-
-            Journalism has given me an opportunity to
-            explore storytelling, writing, visual
-            communication, and the ways information
-            shapes our understanding of the world.
-
-          </p>
-
-
-        </div>
-
-      </section>
-
-
-
-      <!-- =========================================
-           ABOUT
-      ========================================== -->
+      <!-- ABOUT -->
 
       <section id="about" class="about-section">
 
-
         <div class="section-label">
-
-          <span>ABOUT THE JOURNAL</span>
-
+          <span>ABOUT JENNY</span>
           <div class="small-line"></div>
-
         </div>
-
 
         <div class="about-grid">
 
-
-          <h2>
-            Stories matter.
-          </h2>
-
-
           <p>
-
-            Welcome to my journalism portfolio for
-            Reporting and Writing 1. This website
-            documents my coursework, reflections,
-            visual analysis, and exploration of
-            journalism and storytelling.
-
+            Welcome to my portfolio for Reporting and
+            Writing 1. This website documents my coursework,
+            reflections, visual analysis, and exploration
+            of journalism and storytelling.
           </p>
-
 
         </div>
 
       </section>
 
-
     </main>
 
-
-
-    <!-- =========================================
-         FOOTER
-    ========================================== -->
+    <!-- FOOTER -->
 
     <footer>
 
-      <div class="decorative-line"></div>
-
-
       <div class="footer-content">
 
-        <span>
-          THE JOURNAL
-        </span>
+        <span>JENNY WANG</span>
 
-        <span>
-          JENNY WANG • REPORTING & WRITING 1
-        </span>
+        <span>JENNY WANG • REPORTING & WRITING 1</span>
 
-        <span>
-          FALL 2026
-        </span>
+        <span>FALL 2026</span>
 
       </div>
 
     </footer>
 
-
   </div>
 
 </body>
-
 </html>
